@@ -5,4 +5,4 @@
 
 Finalizar con `npm install`
 
-[<Volver>](Home)
+[Volver](Home)
